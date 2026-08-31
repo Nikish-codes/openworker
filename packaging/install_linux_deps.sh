@@ -57,8 +57,8 @@ case "$FAMILY" in
     ;;
   fedora)
     PACKAGES=(
-      gcc-c++ pkgconfig file curl patchelf clang-devel
-      webkit2gtk4.1-devel openssl-devel libayatana-appindicator-devel
+      gcc-c++ pkgconfig file curl patchelf clang-devel cmake
+      webkit2gtk4.1-devel openssl-devel libayatana-appindicator-glib-devel
       librsvg2-devel alsa-lib-devel
     )
     echo "==> dnf install: ${PACKAGES[*]}"
